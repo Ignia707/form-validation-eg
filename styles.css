@@ -1,0 +1,105 @@
+/* CSS for styling the registration form page */
+body {
+    background: linear-gradient(to bottom, #0A0F15, #121820);
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.header-container {
+    background-color: rgba(18, 24, 32, 0.8);
+    margin: 40px 50px;
+    padding: 5px 0;
+    border-radius: 20px;
+    border: 0.3px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 12px 0 rgba(0, 255, 255, 0.75);
+}
+
+.heading {
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 45px;
+}
+
+.registration-card {
+    background-color: rgba(26, 34, 44, 0.2);
+    border: 0.3px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 12px 0 rgba(0, 255, 255, 0.75);
+    margin: 50px 200px;
+    border-radius: 20px;
+    padding: 40px 70px;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+
+.form-section:last-child {
+    margin-bottom: 0;
+}
+
+.form-section label {
+    letter-spacing: 2px;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.text-input, .selector {
+    padding: 17px 15px;
+    background-color: #2F3C4B;
+    border-radius: 15px;
+    border: 0.5px solid rgba(211, 211, 211, 0.4);
+    font-size: 18px;
+    box-shadow: 0 0 6px 0 rgba(0, 255, 255, 0.75);
+    outline: none;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.selector {
+    text-align: center;
+}
+
+.submit-contain {
+    align-self: center;
+    margin-top: 10px;
+}
+
+.submit-button {
+    padding: 12px 50px;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: #2F3C4B;
+    border: 0.5px solid rgba(211, 211, 211, 0.4);
+    color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 6px 0 rgba(0, 255, 255, 0.6);
+    outline: none;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #4a5c70;
+    box-shadow: 0 0 10px 0 rgba(0, 255, 255, 0.9);
+}
+
+.error-text {
+    color: #ff6b6b;
+    font-size: 14px;
+    margin-top: 8px;
+    min-height: 20px;
+    visibility: hidden;
+}
+
+.error-text.visible {
+    visibility: visible;
+}
+
+.text-input.invalid,
+.selector.invalid {
+    border-color: #ff6b6b;
+    box-shadow: 0 0 6px 0 rgba(255, 107, 107, 0.7);
+}

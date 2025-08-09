@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="Ramana KS">
+    <meta name="Description" content="CODM Registration Form">
+
+    <title>Register - CODM</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="header-container">
+            <h1 class="heading">Register - CODM Tourney 2025</h1>
+        </div>
+    </div>
+    <div class="page-wrapper">
+        <div class="registration-card">
+            <form id="registrationForm" novalidate>
+                <div class="form-section">
+                    <label for="playerName">1. Enter your name:</label>
+                    <input type="text" id="playerName" name="playerName" placeholder="Player Name" class="text-input" required>
+                    <span class="error-text" id="playerNameError"></span>
+                </div>
+
+                <div class="form-section">
+                    <label for="gameID">2. Enter your In-Game ID:</label>
+                    <input type="text" id="gameID" name="gameID" placeholder="Player ID" class="text-input" required>
+                    <span class="error-text" id="gameIDError"></span>
+                </div>
+                
+                <div class="form-section">
+                    <label for="universityEmail">3. Enter your university e-mail:</label>
+                    <input type="email" id="universityEmail" name="universityEmail" placeholder="your.name@snuchennai.edu.in" class="text-input" required>
+                    <span class="error-text" id="universityEmailError"></span>
+                </div>
+
+                <div class="form-section">
+                    <label for="phoneNumber">4. Enter your phone number:</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="+91-XXXXXXXXXX" class="text-input" required>
+                    <span class="error-text" id="phoneNumberError"></span>
+                </div>
+
+                <div class="form-section">
+                    <label for="registrationNumber">5. Enter your registration number:</label>
+                    <input type="text" id="registrationNumber" name="registrationNumber" placeholder="23XXXXXX" class="text-input" required>
+                    <span class="error-text" id="registrationNumberError"></span>
+                </div>
+
+                <div class="form-section">
+                    <label for="age">6. Enter your age:</label>
+                    <input type="number" id="age" name="age" placeholder="18+" class="text-input" required>
+                    <span class="error-text" id="ageError"></span>
+                </div>
+
+                <div class="form-section">
+                    <label for="inGameLevel">7. Enter your In-Game Level:</label>
+                    <input type="number" id="inGameLevel" name="inGameLevel" placeholder="300+" class="text-input" required>
+                    <span class="error-text" id="inGameLevelError"></span>
+                </div>
+
+                <div class="form-section">
+                    <label for="yearOfStudy">8. Select your Year:</label>
+                    <select class="selector" id="yearOfStudy" name="yearOfStudy" required>
+                        <option value="" selected disabled>Select Year</option>
+                        <option value="1">I</option>
+                        <option value="2">II</option>
+                        <option value="3">III</option>
+                        <option value="4">IV</option>
+                    </select>
+                    <span class="error-text" id="yearOfStudyError"></span>
+                </div>
+
+                <div class="form-section">
+                    <label for="department">9. Select your department:</label>
+                    <select class="selector" id="department" name="department" required>
+                        <option value="" selected disabled>Select Department</option>
+                        <option value="AIDS">AIDS</option>
+                        <option value="CYBER">CYBER</option>
+                        <option value="IOT">IOT</option>
+                        <option value="LAW">LAW</option>
+                    </select>
+                    <span class="error-text" id="departmentError"></span>
+                </div>
+
+                <div class="form-section">
+                    <div class="submit-contain">
+                        <button class="submit-button" type="submit">Submit</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
